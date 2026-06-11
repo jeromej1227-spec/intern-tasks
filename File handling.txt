@@ -1,0 +1,10 @@
+with open("sample.txt", "r") as file:
+    data = file.read()
+lines = len(data.splitlines())
+words = len(data.split())
+characters = len(data)
+with open("summary.txt", "w") as file:
+    file.write(f"Lines: {lines}\n")
+    file.write(f"Words: {words}\n")
+    file.write(f"Characters: {characters}\n")
+print("Summary written to summary.txt")

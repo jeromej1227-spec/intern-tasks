@@ -1,0 +1,45 @@
+import ProductCard from "./ProductCard";
+function App() {
+  const products = [
+    {
+      image: "https://cdn.mos.cms.futurecdn.net/FUi2wwNdyFSwShZZ7LaqWf.jpg",
+      title: "Laptop",
+      price: 50000
+    },
+    {
+      image: "https://darlingretail.com/cdn/shop/files/iPhone_15_Blue_Pure_Back_iPhone_15_Blue_Pure_Front_2up_Screen__WWEN_800x.jpg?v=1695103868",
+      title: "Mobile",
+      price: 20000
+    },
+    {
+      image: "https://8mm.in/cdn/shop/files/Bowers_Wilkins_PX7_S3_Headphone_black.webp?v=1759395622&width=900",
+      title: "Headphones",
+      price: 3000
+    },
+    {
+      image: "https://m.media-amazon.com/images/I/711hcPp2r8L._AC_UF1000,1000_QL80_.jpg",
+      title: "Keyboard",
+      price: 1500
+    },
+    {
+      image: "data:image/jpeg;base64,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",
+      title: "Mouse",
+      price: 800
+    }
+  ];
+  return (
+    <div>
+      <h1>Product List</h1>
+
+      {products.map((product, index) => (
+        <ProductCard
+          key={index}
+          image={product.image}
+          title={product.title}
+          price={product.price}
+        />
+      ))}
+    </div>
+  );
+}
+export default App;
